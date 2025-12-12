@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  
+  <parameter name="Username" value="revathy@123"></parameter>
+  <parameter name="Password" value="32564525"></parameter>
+  
+    <classes>
+      <class name="testNGpackage.Paramsprogram2"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
